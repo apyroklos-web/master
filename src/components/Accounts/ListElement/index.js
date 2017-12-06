@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import PropTypes from 'prop-types';
 
-const AccountsListElement = ({ matchUrl, id, type, sortcode, currency, balance }) => {
+const AccountsListEl = ({ matchUrl, id, type, sortcode, currency, balance }) => {
    return (
       <Link to={`${matchUrl}/${id}`} className="list-group-item">
          <h4 className="list-group-item-heading">{id}. {type}</h4>
@@ -13,7 +13,7 @@ const AccountsListElement = ({ matchUrl, id, type, sortcode, currency, balance }
    );
 };
 
-AccountsListElement.propTypes = {
+AccountsListEl.propTypes = {
    id: PropTypes.number,
    type: PropTypes.string,
    sortcode: PropTypes.string,
@@ -21,4 +21,4 @@ AccountsListElement.propTypes = {
    balance: PropTypes.number
 }
 
-export default AccountsListElement;
+export default AccountsListEl;
