@@ -5,7 +5,7 @@ const { checkUpdatesValid, applyUpdates } = require('@util/updates');
 // App
 
 // Get all my cards
-exports.getMy = async (req, res, next) => {};
+exports.getMyCards = async (req, res, next) => {};
 
 // Get single card
 exports.getSingle = async (req, res, next) => {};
